@@ -1,0 +1,67 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ----------------------
+# Data & artifacts
+# ----------------------
+data/
+*.csv
+*.tsv
+*.json
+*.parquet
+*.h5
+*.pkl
+*.joblib
+
+# Large raw files
+*.rar
+*.zip
+*.tar.gz
+
+# ----------------------
+# Model outputs
+# ----------------------
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# ----------------------
+# Jupyter notebooks
+# ----------------------
+.ipynb_checkpoints/
+
+# ----------------------
+# Logs & temp files
+# ----------------------
+*.log
+*.tmp
+*.out
+
+# ----------------------
+# IDE / OS files
+# ----------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+
+# ----------------------
+# Build / cache
+# ----------------------
+build/
+dist/
+*.egg-info/
